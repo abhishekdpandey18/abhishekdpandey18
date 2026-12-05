@@ -1,25 +1,25 @@
-# Hi there! 👋 I'm Abhishek Pandey.
+<div align="center">
 
-🎓 Currently pretending to understand everything in class — so far, so good.
+<!-- Terminal Typing Header -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=750&lines=abhishek@kali:~%24+whoami;CSE+Undergrad+%7C+SOC+%26+DFIR+Enthusiast;Zero-Backend+Web+Builder+%26+CLI+Automator" alt="Typing SVG" />
 
-## 👨‍💻 About Me
+<p>
+  <a href="https://linkedin.com/in/abhishekdpandey18"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://tryhackme.com/p/a56"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=88CC14" alt="TryHackMe" /></a>
+  <a href="https://leetcode.com/u/abhishekdpandey18/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+</p>
 
-- 🔭 I’m currently working on: its a secret.
-- 🌱 Currently learning: To drink coffee before debugging.
-- 💬 Ask me about: Why my code works... I have no idea either 🤷‍♂️.
-- 📫 How to reach me: Try shouting my username into the void — it sometimes works.
-- ⚡ Fun fact: I treat semicolons like optional seasoning.
+</div>
 
-## 📂 Featured Projects
+---
 
-- 🔗 [Chess Game in Java](https://github.com/abhishekdpandey18/CheckMate-Java): A full-featured chess app with GUI and persistence layer.
+### `> cat profile.json`
 
-## 📊 GitHub Stats
-
-![Abhishek's GitHub stats](https://github-readme-stats.vercel.app/api?username=abhishekdpandey18&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekdpandey18&layout=compact&theme=radical)
-
-<!---
-abhishekdpandey18/abhishekdpandey18 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.  
----> 
+```json
+{
+  "name": "Abhishek Pandey",
+  "education": "B.Tech CSE (5th Sem) @ Galgotias University",
+  "focus": ["SOC Operations", "Digital Forensics (DFIR)", "Client-Side Web Architecture"],
+  "environment": "Kali Linux / Zsh",
+  "philosophy": "Privacy-first, zero-backend tools that run 100% in the browser or terminal."
+}
