@@ -1,6 +1,8 @@
-<!-- Animated Neon Matrix / Cyber Header Banner -->
+<!-- Reliable Native SVG Cyber Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:03132D,50:0A2540,100:00FF88&height=210&section=header&text=ABHISHEK%20PANDEY&fontSize=46&fontColor=00FF88&fontAlignY=38&desc=SOC%20%26%20DFIR%20Analyst%20Track%20%7C%20Zero-Backend%20Web%20Architect%20%7C%20Linux%20Automator&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=34&duration=1&pause=999999&color=00FF88&background=03132D&center=true&vCenter=true&width=900&height=110&lines=ABHISHEK+PANDEY" alt="Abhishek Pandey" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=58A6FF&background=0D1117&center=true&vCenter=true&width=900&height=45&lines=abhishek%40kali%3A~%24+.%2Finit_session.sh+--mode%3Dsoc-dfir;SOC+%26+DFIR+Analyst+Track+%7C+Zero-Backend+Web+Architect;9%2C050%2B+Contributions+%7C+23+Repositories+%7C+Linux+CLI+Automator" alt="Terminal Prompt" />
 </p>
 
 <!-- Multi-Line Terminal Typing Prompt -->
